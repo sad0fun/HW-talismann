@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "hw_talisman_indicator:item/talisman_epic"
+  }
+}
